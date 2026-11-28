@@ -1,0 +1,7 @@
+# 统一换行：批处理必须是 CRLF 才能稳定被 cmd.exe 解析
+* text=auto
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.py text eol=lf
+*.pyw text eol=lf
+*.md text eol=lf
